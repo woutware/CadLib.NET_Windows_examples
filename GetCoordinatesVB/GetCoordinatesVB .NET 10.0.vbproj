@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ExportExampleVB</RootNamespace>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <DisableWinExeOutputInference>true</DisableWinExeOutputInference>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\Wout Ware.ico</ApplicationIcon>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\..\MyAppKeyPair.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="My Project\**" />
+    <EmbeddedResource Remove="My Project\**" />
+    <None Remove="My Project\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="My Project\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\MyWWLicense.vb" Link="MyWWLicense.vb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\MyAppKeyPair.snk" Link="MyAppKeyPair.snk" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CadLib.NET_Windows_trial" Version="2026.12.31.1" />
+  </ItemGroup>
+</Project>

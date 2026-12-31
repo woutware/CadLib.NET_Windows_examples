@@ -1,0 +1,35 @@
+﻿@using System.Globalization;
+@using WebAspNetMvcApplicationExampleCS.Models;
+@model CadGenerationParameters
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="row">
+    <div>
+        <h1>ASP.NET MVC test page demonstrating dynamic generation of an image using CadLib</h1>
+        <p>
+            This web pages generates a simple CAD drawing with a rectangle and 2 dimensions.
+        </p>
+        <p><a class="btn btn-default" href="https://www.woutware.com/doc/cadlib4.0/index.html">Learn more &raquo;</a></p>
+        <p>
+@using (@Html.BeginForm()) {
+            @Html.LabelFor(m => m.Width)
+            @Html.TextBoxFor(m => m.Width)
+            @Html.LabelFor(m => m.Height)
+            @Html.TextBoxFor(m => m.Height)
+            <button type="submit" name="Generate" value="Post">Submit</button>
+}
+        </p>
+        <p>
+            Below 2 approaches are shown to create a CAD drawing and generate a bitmap for display in a web page.
+            The first approach is by embedding the PNG/base64 encoded into the html img src tag.
+            The second approach is by implementing a HTTP handler that returns the image bytes to an output stream in a separate HTTP request.
+        </p>
+        <h2>PNG/base64 encoded image directly embedded in source</h2>
+        <p>
+            <img src="@Model.GetEncodedImageData()" alt="Clip result" border="0" style="padding:10px" />
+        </p>
+    </div>
+</div>

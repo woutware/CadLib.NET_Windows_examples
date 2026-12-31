@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="ExportExampleCS/ExportExampleCS .NET 10.0.csproj" />
+  <Project Path="ExportExampleVB/ExportExampleVB .NET 10.0.vbproj" />
+  <Project Path="GetCoordinatesCS/GetCoordinatesCS .NET 10.0.csproj" />
+  <Project Path="GetCoordinatesVB/GetCoordinatesVB .NET 10.0.vbproj" />
+  <Project Path="OpenGLExtendedViewExampleCS/OpenGLExtendedViewExampleCS .NET 10.0.csproj" />
+  <Project Path="OpenGLViewExampleCS/OpenGLViewExampleCS .NET 10.0.csproj" />
+  <Project Path="PdfExportExampleCS/PdfExportExampleCS .NET 10.0.csproj" />
+  <Project Path="SvgExportExampleCS/SvgExportExampleCS .NET 10.0.csproj" />
+  <Project Path="WebAspNetMvcApplicationExampleCS/WebAspNetMvcApplicationExampleCS .NET 10.0.csproj" />
+  <Project Path="WinFormsExtendedViewExampleCS/WinFormsExtendedViewExample .NET 10.0.csproj" />
+  <Project Path="WinFormsViewExampleCS/WinFormsViewExampleCS .NET 10.0.csproj" />
+  <Project Path="WpfViewApplicationCS/WpfViewApplicationCS .NET 10.0.csproj" />
+  <Project Path="WriteExampleCS/CadWriteExampleCS .NET 10.0.csproj" />
+  <Project Path="WriteExampleVB/CadWriteExampleVB .NET 10.0.vbproj" />
+</Solution>

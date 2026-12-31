@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <DisableWinExeOutputInference>true</DisableWinExeOutputInference>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\Wout Ware.ico</ApplicationIcon>
+    <StartupObject />
+    <RootNamespace>PdfExportExample</RootNamespace>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\..\MyAppKeyPair.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\WoutWareAppKeyPair.snk" Link="WoutWareAppKeyPair.snk" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\MyWWLicense.cs" Link="MyWWLicense.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\MyAppKeyPair.snk" Link="MyAppKeyPair.snk" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CadLib.NET_Windows_trial" Version="2026.12.31.1" />
+  </ItemGroup>
+</Project>

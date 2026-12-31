@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>..\Wout Ware.ico</ApplicationIcon>
+    <StartupObject />
+    <RootNamespace>WpfViewApplication</RootNamespace>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\..\MyAppKeyPair.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="WW">
+      <HintPath>..\..\WW.dll</HintPath>
+    </Reference>
+    <Reference Include="WW.Cad">
+      <HintPath>..\..\WW.Cad.dll</HintPath>
+    </Reference>
+    <Reference Include="WW.Pdf">
+      <HintPath>..\..\WW.Pdf.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\MyWWLicense.cs" Link="MyWWLicense.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\MyAppKeyPair.snk" Link="MyAppKeyPair.snk" />
+  </ItemGroup>
+</Project>
