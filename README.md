@@ -15,13 +15,13 @@ The MyAppKeyPair.snk linked in the projects are not present in the repository,
 you should generate your own strong name key and keep it private.
 
 1. You can generate a strong name key with the following command in the Visual Studio command prompt:
-    ```sn -k MyKeyPair.snk```
+    ```sn -k MyAppKeyPair.snk```
 
 1. The next step is to extract the public key file from the strong name key (which is a key pair):
-    ```sn -p MyKeyPair.snk MyPublicKey.snk```
+    ```sn -p MyAppKeyPair.snk MyAppPublicKey.snk```
 
 1. Display the public key token for the public key: 	
-    ```sn -t MyPublicKey.snk```
+    ```sn -t MyAppPublicKey.snk```
 
 1. Go to the project properties Signing tab (or Build -> signing in VS2022), and check the "Sign the assembly" checkbox, 
    and choose the strong name key you created.
@@ -35,7 +35,7 @@ you should generate your own strong name key and keep it private.
 - [ExportExampleCS: a C# project showing how to export an AutoCAD drawing to variou bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleCS)
 - [ExportExampleVB: a VB project showing how to export an AutoCAD drawing to variou bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleVB)
 - [PdfExportExampleCS: a C# project showing how to export an AutoCAD drawing to a PDF file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/PdfExportExampleCS)
-- [SvgExportExampleCS: a C# project showing how to export an AutoCAD drawing to a PDF file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/SvgExportExampleCS)
+- [SvgExportExampleCS: a C# project showing how to export an AutoCAD drawing to a SVG file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/SvgExportExampleCS)
 - [WinFormsExtendedViewExampleCS: A C# Windows Forms DWG and DXF file viewer with zoom and pan capabilities.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/WinFormsExtendedViewExampleCS)
 - [WpfViewApplicationWithLineWidthCorrectionCS: A C# WPF DWG and DXF file viewer with zoom and pan capabilities.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/WpfViewApplicationWithLineWidthCorrectionCS)
 - [WriteExampleCS: a C# project showing how to create a basic DWG or DXF file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/WriteExampleCS)
