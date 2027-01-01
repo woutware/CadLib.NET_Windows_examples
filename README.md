@@ -32,8 +32,8 @@ you should generate your own strong name key and keep it private.
 
 ## Example projects overview
 
-- [ExportExampleCS: a C# project showing how to export an AutoCAD drawing to variou bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleCS)
-- [ExportExampleVB: a VB project showing how to export an AutoCAD drawing to variou bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleVB)
+- [ExportExampleCS: a C# project showing how to export an AutoCAD drawing to various bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleCS)
+- [ExportExampleVB: a VB project showing how to export an AutoCAD drawing to various bitmap formats (jpg, png etc).](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/ExportExampleVB)
 - [PdfExportExampleCS: a C# project showing how to export an AutoCAD drawing to a PDF file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/PdfExportExampleCS)
 - [SvgExportExampleCS: a C# project showing how to export an AutoCAD drawing to a SVG file.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/SvgExportExampleCS)
 - [WinFormsExtendedViewExampleCS: A C# Windows Forms DWG and DXF file viewer with zoom and pan capabilities.](https://github.com/woutware/CadLib.NET_Windows_examples/tree/main/WinFormsExtendedViewExampleCS)
